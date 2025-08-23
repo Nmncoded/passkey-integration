@@ -27,7 +27,7 @@ export const users = new Map();
 export const passkeys = new Map<string, PasskeyCredential[]>();
 
 export const rpName = "proway-passkeys";
-export const rpID = "localhost";
+export const rpID = process.env.RP_ID || "localhost";
 export const origin = process.env.NEXTAUTH_URL || "http://localhost:3000";
 
 type RegistrationResponse = {
